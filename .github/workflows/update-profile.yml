@@ -1,0 +1,38 @@
+name: Auto-Update Profile README
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # Every 6 hours automatically
+  workflow_dispatch: # Manual run from GitHub Actions tab
+  repository_dispatch:
+    types: [leetcode-updated] # Instant trigger when LeetCode_Solutions updates
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch LeetCode & GitHub stats and update README.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_profile.py
+
+      - name: Commit updated README if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: auto-update LeetCode & GitHub stats"
+            git push
+          fi
