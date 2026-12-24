@@ -22,17 +22,17 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch LeetCode & GitHub stats and update README.md
+      - name: Generate live SVG cards & update README.md
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_profile.py
 
-      - name: Commit updated README if changed
+      - name: Commit updated assets and README if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md assets/
           if ! git diff --staged --quiet; then
-            git commit -m "chore: auto-update LeetCode & GitHub stats"
+            git commit -m "chore: auto-update live SVG telemetry and stats"
             git push
           fi

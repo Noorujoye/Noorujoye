@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Noorain Warsi Backend Engineering Banner">
+  <defs>
+    <pattern id="dotGrid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" opacity="0.22" />
+    </pattern>
+    <radialGradient id="ambient-light" cx="86%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.11" />
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentBar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="218" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+  <rect x="1" y="1" width="858" height="218" rx="16" fill="url(#dotGrid-light)" />
+  <rect x="1" y="1" width="858" height="218" rx="16" fill="url(#ambient-light)" />
+
+  <!-- Window chrome & coordinates telemetry pill -->
+  <circle cx="28" cy="28" r="4.8" fill="#FF5F56" />
+  <circle cx="44" cy="28" r="4.8" fill="#FFBD2E" />
+  <circle cx="60" cy="28" r="4.8" fill="#27C93F" />
+  <text x="78" y="32" class="mono" font-size="11.5" fill="#64748B">~/noorain-warsi/backend-systems</text>
+
+  <rect x="572" y="15" width="264" height="26" rx="13" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" />
+  <circle cx="588" cy="28" r="4" fill="#16A34A" class="pulse" />
+  <text x="600" y="32" class="mono" font-size="10.8" font-weight="600" fill="#475569">22.7196° N · 75.8577° E · INDORE</text>
+
+  <!-- Subtle backend architecture node motif on right -->
+  <g opacity="0.72">
+    <rect x="652" y="64" width="184" height="96" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+    <text x="668" y="84" class="mono" font-size="10" font-weight="700" fill="#64748B">SYSTEM PIPELINE</text>
+    <rect x="668" y="96" width="44" height="22" rx="6" fill="#FFFFFF" stroke="#0284C7" stroke-width="1" />
+    <text x="690" y="110" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0284C7">API</text>
+    <line x1="712" y1="107" x2="726" y2="107" stroke="#64748B" stroke-width="1.2" />
+    <rect x="726" y="96" width="44" height="22" rx="6" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1" />
+    <text x="748" y="110" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#4F46E5">BATCH</text>
+    <line x1="770" y1="107" x2="784" y2="107" stroke="#64748B" stroke-width="1.2" />
+    <rect x="784" y="96" width="36" height="22" rx="6" fill="#FFFFFF" stroke="#16A34A" stroke-width="1" />
+    <text x="802" y="110" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#16A34A">DB</text>
+    <text x="668" y="142" class="mono" font-size="10" fill="#475569">Spring · Redis · Postgres</text>
+  </g>
+
+  <!-- Main identity & role -->
+  <text x="28" y="94" class="sans" font-size="36" font-weight="800" letter-spacing="-0.8" fill="#0F172A">Noorain Warsi</text>
+  <rect x="28" y="106" width="56" height="3.5" rx="1.75" fill="url(#accentBar-light)" />
+  <text x="28" y="134" class="sans" font-size="15.5" font-weight="600" fill="#0284C7">Java Backend Engineer <tspan fill="#475569" font-weight="400">· Distributed Systems &amp; Cloud APIs</tspan></text>
+  <text x="28" y="158" class="sans" font-size="12.5" fill="#475569">B.Tech CSE '27 · Java 21 · Spring Boot 4 · PostgreSQL · Redis · Docker · Azure</text>
+
+  <!-- Bottom telemetry bar -->
+  <line x1="28" y1="176" x2="832" y2="176" stroke="#E2E8F0" stroke-width="1" />
+
+  <circle cx="34" cy="197" r="3.8" fill="#D97706" />
+  <text x="45" y="201" class="mono" font-size="11.5" fill="#475569">LEETCODE <tspan font-weight="700" fill="#0F172A">300 SOLVED</tspan></text>
+
+  <circle cx="242" cy="197" r="3.8" fill="#0284C7" />
+  <text x="253" y="201" class="mono" font-size="11.5" fill="#475569">REPOS <tspan font-weight="700" fill="#0F172A">20 PUBLIC</tspan></text>
+
+  <circle cx="430" cy="197" r="3.8" fill="#4F46E5" />
+  <text x="441" y="201" class="mono" font-size="11.5" fill="#475569">ZONE <tspan font-weight="700" fill="#0F172A">IST UTC+5:30</tspan></text>
+
+  <circle cx="622" cy="197" r="3.8" fill="#16A34A" />
+  <text x="633" y="201" class="mono" font-size="11.5" fill="#475569">STATUS <tspan font-weight="700" fill="#16A34A">OPEN TO ROLES</tspan></text>
+</svg>
