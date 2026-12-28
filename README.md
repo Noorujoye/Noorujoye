@@ -61,7 +61,7 @@
 <br/>
 
 <!-- LEETCODE:START -->
-**LeetCode (`@Noorain_Warsi`)** — **300** solved (`Easy 140` · `Medium 139` · `Hard 21`) · Updated `28 Dec 2026, 11:24 AM IST`
+**LeetCode (`@Noorain_Warsi`)** — **300** solved (`Easy 140` · `Medium 139` · `Hard 21`) · Updated `28 Dec 2026, 09:43 PM IST`
 
 - [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) · `11 Dec 2026`
 - [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) · `09 Dec 2026`
@@ -75,8 +75,8 @@
 <!-- GITHUB:START -->
 **Recently Active GitHub Repositories**
 
+- [my-portfolio](https://github.com/Noorujoye/my-portfolio) (`JavaScript` · `28 Dec 2026`)
 - [Automated-Payroll-Processing-System](https://github.com/Noorujoye/Automated-Payroll-Processing-System) (`Java` · `25 Dec 2026`) — Fault-tolerant asynchronous payroll batch processing engine in Java 21, Spring Boot 4, PostgreSQL 16, Redis 7 & Docker
-- [my-portfolio](https://github.com/Noorujoye/my-portfolio) (`JavaScript` · `29 Nov 2026`)
 - [P-16-Major](https://github.com/Noorujoye/P-16-Major) (`Code` · `15 Nov 2026`)
 - [microservice-poc](https://github.com/Noorujoye/microservice-poc) (`Code` · `09 Nov 2026`)
 <!-- GITHUB:END -->
