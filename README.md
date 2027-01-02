@@ -61,13 +61,13 @@
 <br/>
 
 <!-- LEETCODE:START -->
-**LeetCode (`@Noorain_Warsi`)** — **301** solved (`Easy 141` · `Medium 139` · `Hard 21`) · Updated `02 Jan 2027, 11:18 AM IST`
+**LeetCode (`@Noorain_Warsi`)** — **302** solved (`Easy 141` · `Medium 140` · `Hard 21`) · Updated `02 Jan 2027, 06:57 PM IST`
 
+- [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) · `02 Jan 2027`
 - [First Bad Version](https://leetcode.com/problems/first-bad-version/) · `02 Jan 2027`
 - [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) · `11 Dec 2026`
 - [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) · `09 Dec 2026`
 - [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) · `09 Dec 2026`
-- [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) · `08 Dec 2026`
 <!-- LEETCODE:END -->
 
 ---
